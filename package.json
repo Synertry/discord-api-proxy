@@ -28,8 +28,8 @@
 		"cf-typegen": "wrangler types --env-interface CloudflareBindings"
 	},
 	"dependencies": {
-		"@hono/swagger-ui": "^0.6.5",
-		"@hono/zod-openapi": "^1.6.5",
+		"@hono/swagger-ui": "^0.6.6",
+		"@hono/zod-openapi": "^1.7.0",
 		"hono": "^5.0.6",
 		"yaml": "^2.9.1"
 	},
